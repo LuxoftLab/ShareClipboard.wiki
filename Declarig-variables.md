@@ -1,6 +1,3 @@
-                             Declaring variables:
-
-
 * Declare each variable on a separate line.
 * Avoid short or meaningless names (e.g. “a”, “rbarr”, “nughdeget”).
 * Single character variable names are only okay for counters and temporaries, where the purpose of the
