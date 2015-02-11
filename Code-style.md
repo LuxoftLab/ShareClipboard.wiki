@@ -1,4 +1,4 @@
-                                                 Declaring variables:
+                        Declaring variables:
 
 
 * Declare each variable on a separate line.
