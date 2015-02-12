@@ -1,11 +1,11 @@
+
+***
+
 * Declare each variable on a separate line.
 * Avoid short or meaningless names (e.g. “a”, “rbarr”, “nughdeget”).
 * Single character variable names are only okay for counters and temporaries, where the purpose of the
   variable is obvious.
-* Wait when declaring a variable until it is needed.
 
-
-***
 Simple:  
 `// Wrong`  
 `int a, b;`  
@@ -22,7 +22,6 @@ Simple:
 * Variables and functions start with a lower-case letter. Each consecutive word in a variable’s name starts with an upper-case letter.
 * Avoid abbreviations.
 
-***
 Simple:  
 `// Wrong`  
 `short Cntr;`  
