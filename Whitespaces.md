@@ -42,11 +42,11 @@
 
 * By extension, use a new line for the body of a control flow statement:
 
-`// Wrong`
-`if (foo) bar();`
+`// Wrong`  
+`if (foo) bar();`  
            
-`// Correct`
-`if (foo)`
-`bar();`
+`// Correct`  
+`if (foo)`  
+`bar();`  
 
 ***
