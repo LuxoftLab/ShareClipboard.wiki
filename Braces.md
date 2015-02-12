@@ -65,35 +65,35 @@ Exception 2: Brace symmetry: Use braces also in if-then-else blocks where either
    `++it;`  
 `}`  
            
-`// Correct`
-`if (address.isEmpty()) {`
-    `return false;`
-`} else {`
-   `qDebug("%s", qPrintable(address));`
-   `++it;`
-`}`
+`// Correct`  
+`if (address.isEmpty()) {`  
+    `return false;`  
+`} else {`  
+   `qDebug("%s", qPrintable(address));`  
+   `++it;`  
+`}`  
            
-`// Wrong`
-`if (a)`
-    `if (b)`
-       `...`
-`else`
-    `...`
+`// Wrong`  
+`if (a)`  
+    `if (b)`  
+       `...`  
+`else`  
+    `...`  
            
-`// Correct`
-`if (a) {`
-    `if (b)`
-        `...`
-`else`
-    `...`
-`}`
+`// Correct`  
+`if (a) {`  
+    `if (b)`  
+        `...`  
+`else`  
+    `...`  
+`}`  
 
 ***
 
 **Use curly braces when the body of a conditional statement is empty:**
 
-`// Wrong`
-`while (a);`
+`// Wrong`  
+`while (a);`  
            
-`// Correct`
-`while (a) {}`
+`// Correct`  
+`while (a) {}`  
