@@ -2,10 +2,11 @@
 
 `// Wrong`  
 `if (a && b || c)`  
-           
+    
 `// Correct`  
 `if ((a && b) || c)`  
            
+
 `// Wrong`  
 `a + b & c`  
            
