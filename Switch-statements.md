@@ -3,14 +3,14 @@
 
 `switch (myEnum) {`  
 `case Value1:`  
-    `doSomething();`  
+`    doSomething();`  
     `break;`  
 `case Value2:`  
 `case Value3:`  
-    `doSomethingElse();`  
-    `// fall through`  
+`    doSomethingElse();`   
+// fall through  
 `default:`  
-    `defaultHandling();`  
+`    defaultHandling();`  
     `break;`  
 `}`  
 
